@@ -1,0 +1,46 @@
+Season,Manager,Type,Player,Position,Fee_M_Eur,Apps,Goals,Assists,Status
+2013-14,Moyes,Arrival,Juan Mata,MF,44.7,285,51,47,Club Legend
+2013-14,Moyes,Arrival,Marouane Fellaini,MF,32.4,177,22,12,Sold
+2013-14,Moyes,Arrival,Wilfried Zaha,FW,11.8,4,0,0,Flop
+2014-15,Van Gaal,Arrival,Angel Di Maria,FW,75.0,32,4,12,Flop
+2014-15,Van Gaal,Arrival,Ander Herrera,MF,36.0,189,20,27,Sold
+2014-15,Van Gaal,Arrival,Luke Shaw,DF,37.5,270,4,28,Current Squad
+2014-15,Van Gaal,Arrival,Falcao,FW,7.6,29,4,5,Loan End
+2014-15,Van Gaal,Departure,Danny Welbeck,FW,20.0,142,29,21,Academy Grad
+2015-16,Van Gaal,Arrival,Anthony Martial,FW,60.0,317,90,53,Sold
+2015-16,Van Gaal,Arrival,Morgan Schneiderlin,MF,35.0,47,1,1,Sold
+2015-16,Van Gaal,Arrival,Memphis Depay,FW,34.0,53,7,6,Flop
+2015-16,Van Gaal,Departure,Angel Di Maria,FW,63.0,32,4,12,Sold
+2016-17,Mourinho,Arrival,Paul Pogba,MF,105.0,226,39,51,Free Agent
+2016-17,Mourinho,Arrival,Henrikh Mkhitaryan,MF,42.0,63,13,11,Sold
+2016-17,Mourinho,Arrival,Eric Bailly,DF,38.0,113,1,1,Sold
+2016-17,Mourinho,Arrival,Zlatan Ibrahimovic,FW,0.0,53,29,10,Legend
+2016-17,Mourinho,Departure,Memphis Depay,FW,16.0,53,7,6,Sold
+2017-18,Mourinho,Arrival,Romelu Lukaku,FW,84.7,96,42,13,Sold
+2017-18,Mourinho,Arrival,Nemanja Matic,MF,44.7,189,4,11,Free Agent
+2017-18,Mourinho,Arrival,Victor Lindelof,DF,35.0,249,4,7,Current Squad
+2017-18,Mourinho,Arrival,Alexis Sanchez,FW,34.0,45,5,9,Flop
+2018-19,Mourinho,Arrival,Fred,MF,59.0,213,14,19,Sold
+2018-19,Mourinho,Arrival,Diogo Dalot,DF,22.0,130,5,10,Current Squad
+2018-19,Mourinho,Departure,Daley Blind,DF,16.0,141,6,10,Sold
+2019-20,Solskjaer,Arrival,Harry Maguire,DF,87.0,195,9,7,Current Squad
+2019-20,Solskjaer,Arrival,Bruno Fernandes,MF,65.0,215,70,60,Captain
+2019-20,Solskjaer,Arrival,Aaron Wan-Bissaka,DF,55.0,175,2,13,Sold
+2019-20,Solskjaer,Departure,Romelu Lukaku,FW,74.0,96,42,13,Sold
+2020-21,Solskjaer,Arrival,Donny van de Beek,MF,39.0,62,2,2,Flop
+2020-21,Solskjaer,Arrival,Edinson Cavani,FW,0.0,59,19,7,Free Agent
+2021-22,Solskjaer,Arrival,Jadon Sancho,FW,85.0,82,12,6,On Loan
+2021-22,Solskjaer,Arrival,Raphael Varane,DF,40.0,79,2,1,Current Squad
+2021-22,Solskjaer,Arrival,Cristiano Ronaldo,FW,17.0,54,27,5,Legend
+2021-22,Solskjaer,Departure,Daniel James,FW,29.1,74,9,9,Sold
+2022-23,Ten Hag,Arrival,Antony,FW,95.0,66,9,4,Underperf.
+2022-23,Ten Hag,Arrival,Casemiro,MF,70.7,68,12,8,Current Squad
+2022-23,Ten Hag,Arrival,Lisandro Martinez,DF,57.4,55,1,0,Current Squad
+2023-24,Ten Hag,Arrival,Rasmus Hojlund,FW,73.9,30,10,2,Current Squad
+2023-24,Ten Hag,Arrival,Mason Mount,MF,64.2,12,0,1,Injury
+2023-24,Ten Hag,Arrival,Andre Onana,GK,50.2,30,0,0,Current Squad
+2023-24,Ten Hag,Departure,Dean Henderson,GK,17.5,29,0,0,Academy Grad
+2024-25,Ten Hag,Arrival,Leny Yoro,DF,62.0,0,0,0,New Signing
+2024-25,Ten Hag,Arrival,Matthijs de Ligt,DF,45.0,0,0,0,New Signing
+2024-25,Ten Hag,Departure,Mason Greenwood,FW,30.0,129,35,12,Sold
+2024-25,Ten Hag,Departure,Scott McTominay,MF,30.0,230,25,8,Academy Grad
